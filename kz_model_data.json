@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "live: 1/7 источников",
   "fx": {
     "usdkzt": 490.0
@@ -20,7 +20,7 @@
     "copper": 6.0
   },
   "drivers": {
-    "fdiUsdBn": -0.9,
+    "fdiUsdBn": -1.0,
     "laborForce": 10009918
   },
   "exports": [
